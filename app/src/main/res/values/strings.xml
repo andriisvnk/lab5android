@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Lab5 Level</string>
+    <string name="sensor_unavailable">Акселерометр недоступний на цьому пристрої</string>
+</resources>
